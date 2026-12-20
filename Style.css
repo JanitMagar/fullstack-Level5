@@ -1,0 +1,96 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  margin: 0;
+  line-height: 1.5;
+}
+
+img, video, audio {
+  max-width: 50x%;
+}
+
+video, audio {
+  width: 100%;
+}
+
+header, footer {
+  padding: 15px;
+}
+
+nav {
+  display: left;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 40px;
+  font-size: 30px;
+}
+
+nav a:hover {
+  background: black;
+  color: white;
+}
+
+.page-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+main {
+  grid-column: 1 / -1;
+}
+
+aside {
+  height: fit-content;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+.card, .material {
+  border: 1px solid black;
+  padding: 10px;
+}
+
+.hero, .materials-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.hero-text, .material {
+  flex: 1 1 200px;
+}
+
+.button {
+  display: inline-block;
+  background: black;
+  color: white;
+  padding: 10px 15px;
+}
+
+.cards, .footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card:hover {
+  background: #eee;
+}
+
+.card img {
+  display: block;
+  height: 100px;
+  margin: 0 auto;
+}
+
+.small {
+  width: 120px;
+}
+
+figcaption {
+  font-style: italic;
+}
